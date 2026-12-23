@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lok Sewa MCQ Practice</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <button id="menuBtn" class="icon-btn" aria-label="Open topic menu" aria-controls="sidebar" aria-expanded="false">☰</button>
+    <div class="brand">
+      <strong>Lok Sewa · Computer Engineer</strong>
+      <span>Paper I · Part I · General Awareness &amp; General Ability</span>
+    </div>
+    <span id="langSeg" class="seg lang-seg" role="group" aria-label="Question language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="ne" aria-pressed="false" lang="ne">नेपाली</button>
+      <button type="button" data-lang="both" aria-pressed="false" lang="ne">दुवै / Both</button>
+    </span>
+    <form id="searchForm" class="search" role="search">
+      <label for="searchInput" class="sr-only">Search questions</label>
+      <input id="searchInput" type="search" placeholder="Search all questions…" autocomplete="off">
+    </form>
+  </header>
+
+  <div class="layout">
+    <nav id="sidebar" class="sidebar" aria-label="Syllabus topics">
+      <div id="navTree"></div>
+      <div class="sidebar-foot">
+        <button id="resetProgress" class="link-btn" type="button">Reset my progress</button>
+      </div>
+    </nav>
+
+    <main id="main" class="main" tabindex="-1">
+      <div id="view"></div>
+    </main>
+  </div>
+
+  <div id="overlay" class="overlay" hidden></div>
+
+  <script src="js/questions.js"></script>
+  <script src="js/ne/part01.js"></script>
+  <script src="js/ne/part02.js"></script>
+  <script src="js/ne/part03.js"></script>
+  <script src="js/ne/part04.js"></script>
+  <script src="js/ne/part05.js"></script>
+  <script src="js/ne/part06.js"></script>
+  <script src="js/ne/part07.js"></script>
+  <script src="js/ne/part08.js"></script>
+  <script src="js/ne/part09.js"></script>
+  <script src="js/ne/part10.js"></script>
+  <script src="js/ne/part11.js"></script>
+  <script src="js/ne/part12.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
